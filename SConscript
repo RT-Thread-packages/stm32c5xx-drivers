@@ -12,6 +12,6 @@ hal/stm32c5xx_hal_rcc.c
 if GetDepend('RT_USING_SERIAL'):
     src += ['hal/stm32c5xx_hal_uart.c']
 
-group = DefineGroup('STM32C5-HAL', src, depend=['PKG_USING_STM32C5_HAL_DRIVER'],
+group = DefineGroup('STM32C5-LL', src, depend=['PKG_USING_STM32C5_LL_DRIVER'],
                     CPPPATH=[os.path.join(cwd, 'hal'), os.path.join(cwd, 'll')])
 Return('group')
